@@ -1,0 +1,46 @@
+{
+  "title": "MHES FOOTBALL LEAGUE",
+  "teams": [
+  
+
+    {
+      "id": "t1797733233921",
+      "name": "ZEBLAZZKI"
+    },
+    {
+      "id": "t1797733245498",
+      "name": "PULIMADA"
+    },
+    {
+      "id": "t1797733260260",
+      "name": "EZHILAKKARA"
+    },
+    {
+      "id": "t1797733273890",
+      "name": "MUNDAKKAL"
+    },
+    {
+      "id": "t1797733281502",
+      "name": "KACHIKOTTA"
+    },
+    {
+      "id": "t1797733305529",
+      "name": "REAPERS"
+    },
+    {
+      "id": "t1797733312958",
+      "name": "NENCHANKOTTA"
+    }
+  ],
+  "matches": [
+    {
+      "id": "m1797733410207",
+      "homeId": "t1797733233921",
+      "awayId": "t1797733245498",
+      "date": "2027-01-20T19:30",
+      "venue": "MANGALAD TURF",
+      "status": "live",
+      "goals": []
+    }
+  ]
+}
